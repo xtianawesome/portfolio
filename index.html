@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christian Hipolito — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Christian Kient Y. Hipolito — Full-Stack Developer building mobile and web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>CH<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, my name is</p>
+        <h1 class="hero-name">Christian Kient Hipolito.</h1>
+        <h2 class="hero-tagline">I build things for the web &amp; mobile.</h2>
+        <p class="hero-description">
+          I'm a Full-Stack Developer based in Leyte, Philippines, with 5+ years of
+          experience crafting robust mobile and web applications across
+          <span class="hl">.NET</span>, <span class="hl">React</span>,
+          <span class="hl">React Native</span>, and <span class="hl">Laravel</span>.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:xtiankient.hipolito@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/xtianhipolito" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+          </a>
+          <a href="tel:+639108306768" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="window-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="window-title">developer.ts</span>
+          </div>
+          <pre class="code-body"><code><span class="tk-key">const</span> <span class="tk-var">developer</span> = {
+  <span class="tk-prop">name</span>: <span class="tk-str">'Christian Hipolito'</span>,
+  <span class="tk-prop">role</span>: <span class="tk-str">'Full-Stack Developer'</span>,
+  <span class="tk-prop">location</span>: <span class="tk-str">'Leyte, Philippines'</span>,
+  <span class="tk-prop">stack</span>: [
+    <span class="tk-str">'.NET'</span>, <span class="tk-str">'React'</span>, <span class="tk-str">'TypeScript'</span>,
+    <span class="tk-str">'React Native'</span>, <span class="tk-str">'Laravel'</span>
+  ],
+  <span class="tk-prop">available</span>: <span class="tk-bool">true</span>,
+  <span class="tk-prop">coffee</span>: <span class="tk-bool">true</span>
+};</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hello! I'm Christian, a software engineer who enjoys building things that live
+            on the internet. My journey started back in 2015 in tech support, and along
+            the way I discovered I loved making products that real people use.
+          </p>
+          <p>
+            Today, I work as a Full-Stack Developer building responsive web applications
+            with <strong>.NET / C#</strong> and <strong>React / Blazor</strong>, integrating
+            REST APIs, managing data with Entity Framework, and deploying to
+            <strong>Azure</strong> with CI/CD pipelines.
+          </p>
+          <p>
+            Over the years, I've shipped <strong>15+ apps</strong> across pharmacy logistics,
+            booking systems, parking, and security — working with everything from
+            React Native to Laravel to Sybase stored procedures.
+          </p>
+          <p>Here are a few technologies I've been working with recently:</p>
+          <ul class="tech-list">
+            <li>TypeScript / JavaScript</li>
+            <li>.NET / C#</li>
+            <li>React &amp; React Native</li>
+            <li>Laravel / PHP</li>
+            <li>Angular &amp; Vue</li>
+            <li>SQL &amp; Sybase</li>
+          </ul>
+        </div>
+        <div class="about-photo">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+              <span class="photo-initials">CH</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">02.</span> Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          </div>
+          <h3>Languages</h3>
+          <ul>
+            <li>JavaScript / TypeScript</li>
+            <li>C# / .NET</li>
+            <li>Java</li>
+            <li>PHP</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>React &amp; React Native</li>
+            <li>Angular</li>
+            <li>Vue.js</li>
+            <li>jQuery</li>
+            <li>HTML5 / CSS3</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Backend &amp; Data</h3>
+          <ul>
+            <li>.NET / Entity Framework</li>
+            <li>Laravel</li>
+            <li>RESTful APIs</li>
+            <li>Sybase Central</li>
+            <li>Firebase</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Tools &amp; DevOps</h3>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>Docker</li>
+            <li>Azure</li>
+            <li>CI/CD Pipelines</li>
+            <li>Jira / VSCode</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">03.</span> Where I've Worked</h2>
+      <div class="experience-wrapper">
+        <div class="exp-tabs" role="tablist">
+          <button class="exp-tab active" data-tab="0">Multiplymii</button>
+          <button class="exp-tab" data-tab="1">Suiteworks</button>
+          <button class="exp-tab" data-tab="2">Bliss</button>
+          <button class="exp-tab" data-tab="3">Tudlo</button>
+          <button class="exp-tab" data-tab="4">Sykes</button>
+        </div>
+        <div class="exp-content">
+          <div class="exp-panel active" data-panel="0">
+            <h3>Full-Stack Developer <span class="exp-company">@ Multiplymii</span></h3>
+            <p class="exp-date">July 2025 – January 2026</p>
+            <ul class="exp-list">
+              <li>Designed, developed, and maintained robust web applications using <strong>.NET / C#</strong> with <strong>React.js</strong> and <strong>Blazor</strong>.</li>
+              <li>Built responsive, cross-browser front-end components using HTML, CSS, and JavaScript.</li>
+              <li>Developed and integrated <strong>RESTful APIs</strong> connecting front-end and back-end services.</li>
+              <li>Managed data persistence using <strong>Entity Framework</strong> with SQL and NoSQL databases.</li>
+              <li>Deployed and monitored applications in <strong>Azure</strong>, with CI/CD pipelines and <strong>Docker</strong> containerization.</li>
+              <li>Participated in code reviews to maintain clean, scalable, and well-tested code.</li>
+            </ul>
+          </div>
+          <div class="exp-panel" data-panel="1">
+            <h3>Software Engineer <span class="exp-company">@ Suiteworks</span></h3>
+            <p class="exp-date">August 2020 – July 2025 · Cebu City</p>
+            <ul class="exp-list">
+              <li>Reviewed project specifications and designed technology solutions that exceeded performance expectations.</li>
+              <li>Developed pharmacy software using <strong>React Native</strong> for mobile and <strong>.NET</strong> for the API.</li>
+              <li>Constructed complex stored procedures using <strong>SQL</strong> and <strong>Sybase Central</strong>.</li>
+              <li>Collaborated with engineers and QA to deliver scalable, performant solutions to clients.</li>
+            </ul>
+          </div>
+          <div class="exp-panel" data-panel="2">
+            <h3>Mobile &amp; Web Developer <span class="exp-company">@ Bliss Application Solutions</span></h3>
+            <p class="exp-date">April 2019 – October 2019 · Cebu City</p>
+            <ul class="exp-list">
+              <li>Developed a full booking application using <strong>Java</strong> for Android and <strong>Laravel</strong> for the backend API.</li>
+              <li>Demonstrated strong organizational and time-management skills while juggling multiple parallel projects.</li>
+              <li>Shipped the Bliss Massage mobile app along with its admin website and API.</li>
+            </ul>
+          </div>
+          <div class="exp-panel" data-panel="3">
+            <h3>Android Developer <span class="exp-company">@ Tudlo Innovation Solutions</span></h3>
+            <p class="exp-date">May 2018 – January 2019 · Cebu City</p>
+            <ul class="exp-list">
+              <li>Designed user interfaces that engaged users and produced immersive experiences.</li>
+              <li>Developed multiple Android applications using <strong>Java</strong> in Android Studio.</li>
+              <li>Modified existing applications to correct errors and optimize efficiency.</li>
+            </ul>
+          </div>
+          <div class="exp-panel" data-panel="4">
+            <h3>Technical Support Representative <span class="exp-company">@ Sykes Asia</span></h3>
+            <p class="exp-date">November 2015 – March 2017 · Cebu City</p>
+            <ul class="exp-list">
+              <li>Diagnosed and resolved technical problems related to mobile device malfunctions.</li>
+              <li>Translated complex technical issues into digestible language for non-technical users.</li>
+              <li>Collaborated with supervisors to escalate and address customer inquiries efficiently.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="section-num">04.</span> Things I've Built</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Mobile</span>
+            </div>
+          </div>
+          <h3 class="project-title">SRx Delivery 2.0</h3>
+          <p class="project-desc">A full-featured pharmacy delivery system enabling real-time order tracking, route handling, and dispatch management for couriers.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>.NET</li><li>SQL</li>
+          </ul>
+        </article>
+
+        <article class="project-card featured">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Mobile + Web</span>
+            </div>
+          </div>
+          <h3 class="project-title">MyRx</h3>
+          <p class="project-desc">Patient-facing pharmacy companion app with prescription management, order placement, and refill reminders, integrated with the SRx ecosystem.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>.NET API</li><li>Sybase</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Mobile</span>
+            </div>
+          </div>
+          <h3 class="project-title">SRx Logistics</h3>
+          <p class="project-desc">Logistics-focused mobile application for warehouse and shipment workflows, featuring barcode scanning and real-time inventory sync.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>REST API</li>
+          </ul>
+        </article>
+
+        <!-- <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Web</span>
+            </div>
+          </div>
+          <h3 class="project-title">Bliss Massage Platform</h3>
+          <p class="project-desc">End-to-end booking platform: customer mobile app, admin website, and Laravel API powering schedule management and payments.</p>
+          <ul class="project-stack">
+            <li>Java</li><li>Laravel</li><li>MySQL</li>
+          </ul>
+        </article> -->
+
+        <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Mobile</span>
+            </div>
+          </div>
+          <h3 class="project-title">Dibz Parking &amp; Valet / Luvpark</h3>
+          <p class="project-desc">Smart parking and valet apps that let users reserve spots and request valet assistance — built across the Tudlo and freelance projects.</p>
+          <ul class="project-stack">
+            <li>Android (Java)</li><li>Firebase</li>
+          </ul>
+        </article>
+
+        <!-- <article class="project-card featured">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Freelance</span>
+            </div>
+          </div>
+          <h3 class="project-title">Shecurity</h3>
+          <p class="project-desc">A safety-focused mobile application empowering users with quick-alert features and trusted contact networks for personal security.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>Firebase</li>
+          </ul>
+        </article> -->
+
+        <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Freelance</span>
+            </div>
+          </div>
+          <h3 class="project-title">Plzfinder</h3>
+          <p class="project-desc">A locator app helping users find and connect with services nearby, with a clean UX and integrated maps.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>Maps API</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Web</span>
+            </div>
+          </div>
+          <h3 class="project-title">API Documentation</h3>
+          <p class="project-desc">Internal documentation portal for Suiteworks' family of mobile apps, easing onboarding and integration for client teams.</p>
+          <ul class="project-stack">
+            <li>.NET</li><li>Markdown</li>
+          </ul>
+        </article>
+
+        <!-- <article class="project-card">
+          <div class="project-header">
+            <svg class="project-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            <div class="project-links">
+              <span class="project-tag">Freelance</span>
+            </div>
+          </div>
+          <h3 class="project-title">Fishnet</h3>
+          <p class="project-desc">A community-driven application connecting fishing enthusiasts with location data, catches, and tips.</p>
+          <ul class="project-stack">
+            <li>React Native</li><li>Node.js</li>
+          </ul>
+        </article> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section-contact">
+    <div class="container container-narrow">
+      <p class="contact-intro"><span class="section-num">05.</span> What's Next?</p>
+      <h2 class="contact-title">Get In Touch</h2>
+      <p class="contact-text">
+        I'm currently exploring new opportunities and would love to hear about projects
+        where I can contribute. Whether you have a question or just want to say hi,
+        my inbox is always open.
+      </p>
+      <a href="mailto:xtiankient.hipolito@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+
+      <div class="contact-info">
+        <a href="mailto:xtiankient.hipolito@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          xtiankient.hipolito@gmail.com
+        </a>
+        <a href="tel:+639108306768">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          +63 910 830 6768
+        </a>
+        <a href="https://linkedin.com/in/xtianhipolito" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+          linkedin.com/in/xtianhipolito
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Designed &amp; built by Christian Kient Hipolito · &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
